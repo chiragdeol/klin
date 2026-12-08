@@ -1,6 +1,5 @@
-import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
+/** @type {import('next').NextConfig} */
+const nextConfig = {
   // Plain HTML. Gzip makes some local previews show a binary page instead of the site.
   compress: false,
   turbopack: {
